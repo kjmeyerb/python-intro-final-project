@@ -1,16 +1,16 @@
 import requests
 import os
 import argparse
+import csv
 
 #run in terminal to activate stored API key:
     #source ~/.bashrc
     #python -c "import os; print(os.getenv('REST_COUNTRIES_API_KEY') is not None)"
         #should return True
 
-API_URL = "https://api.restcountries.com/countries/v5"  # Replace with your chosen API endpoint
+API_URL = "https://api.restcountries.com/countries/v5?limit=100"  # Replace with your chosen API endpoint
 
 def fetch_data():
-    """Fetch data from the API. Returns the raw JSON response, or an empty list on failure."""
     API_KEY = os.environ.get("REST_COUNTRIES_API_KEY")
     if not API_KEY:
         print("No API key found. Set REST_COUNTRIES_API_KEY and try again.")
@@ -26,19 +26,18 @@ def fetch_data():
         return []
 
 def process_data(records):
-    """Extract and transform the fields you need. Returns a list of dictionaries."""
     country_code_dict = {record.get("codes", {}).get("alpha_3"):
                         record.get("names", {}).get("common","Unknown")
                         for record in records}
     results = []
     for record in records:
         results.append({
-            "name": record.get("names", {}).get("common","Unknown"),
-            "region": record.get("region", "Unknown"),
-            "languages": [lang["name"] for lang in record.get("languages", [])],
+            "name": record.get("names", {}).get("common") or "Unknown",
+            "region": record.get("region") or "Unknown",
+            "languages": [lang["name"] for lang in record.get("languages") or []] or ["Unknown"],
             "borders": [country_code_dict.get(code,code)
-                for code in record.get("borders", [])] or "None",
-            "code": record.get("codes", {}).get("alpha_3", "Unknown") or "None",
+                for code in record.get("borders", "Unknown") or []] or ["None"],
+            "code": record.get("codes", {}).get("alpha_3") or "None",
         })
     return results
 
@@ -54,7 +53,40 @@ def display_by_language(results, language):
                 f"\n\tRegion: {country["region"]}"
                 f"\n\tBorders: {", ".join(country["borders"])}"
                 f"\n\tOfficial Languages: {", ".join(country["languages"])}")
-            
+
+def is_valid(result):
+    return result["name"] != "Unknown"
+
+def scrubbed(value):
+    return "" if value in (None, "Unknown", ["Unknown"]) else value
+
+def clean_data(results):
+    cleaned = []
+    for r in results:
+        if is_valid(r):
+            cleaned.append({
+                "name": scrubbed(r["name"]),
+                "region": scrubbed(r["region"]),
+                "languages": ", ".join(scrubbed(r["languages"])),
+                "borders": ", ".join(scrubbed(r["borders"])),
+                "code": scrubbed(r["code"]),
+            })
+    return cleaned
+
+def export_to_csv(cleaned, filename):
+    if not cleaned:
+        print("No records to export.")
+        return
+    
+    fieldnames = list(cleaned[0].keys())
+
+    with open(filename, "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(cleaned)
+
+    print(f"Exported {len(cleaned)} records to {filename}.")
+
 def main():    
     data = fetch_data()
     results = process_data(data)
@@ -80,6 +112,9 @@ def main():
     #         return
     #     else:
     #         print(f"\nNot an available language. Try again.\n")
+    
+    filename="output.csv"
+    export_to_csv(clean_data(results), filename)
              
 if __name__ == "__main__":
     main()
