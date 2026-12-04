@@ -41,3 +41,7 @@ Describe each interaction your CLI supports.
 - **Filter by language** —  Enter a language as a command-line argument to display all countries where that language is an official language.
 - **Language validation** — The program uses argparse to validate the language against the available languages returned by the API. If an unsupported language is entered, the program displays an error and the available choices.
 - **Country information** — For each matching country, the program displays: Country name, Geographic region, Bordering countries, Official languages
+
+## Data Cleaning Decisions
+
+I included name, region, languages, borders, and code in the CSV. Records without a country name were excluded because a name is a basic requirement for identifying a country. For terminal output, missing regions and languages default to Unknown, missing country codes default to None, and missing border keys default to Unknown, while empty border lists remain None because some countries legitimately have no land borders; for the CSV, I removed the Unknown defaults and left those cells blank while retaining None where it represents a valid value. I retrieved the maximum 100 available records to build a country_code_dict that could replace border codes with country names, recognizing that borders belonging to countries outside the retrieved records would remain unsubstituted. Finally, I normalized list-valued fields, such as languages and borders, into CSV-compatible strings using the .join() method.

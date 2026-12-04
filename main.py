@@ -8,7 +8,7 @@ import csv
     #python -c "import os; print(os.getenv('REST_COUNTRIES_API_KEY') is not None)"
         #should return True
 
-API_URL = "https://api.restcountries.com/countries/v5"  # Replace with your chosen API endpoint
+API_URL = "https://api.restcountries.com/countries/v5?limit=100"  # Replace with your chosen API endpoint
 
 def fetch_data():
     API_KEY = os.environ.get("REST_COUNTRIES_API_KEY")
@@ -36,8 +36,8 @@ def process_data(records):
             "region": record.get("region") or "Unknown",
             "languages": [lang["name"] for lang in record.get("languages") or []] or ["Unknown"],
             "borders": [country_code_dict.get(code,code)
-                for code in record.get("borders") or []] or ["None"],
-            "code": record.get("codes", {}).get("alpha_3", "Unknown") or "None",
+                for code in record.get("borders", "Unknown") or []] or ["None"],
+            "code": record.get("codes", {}).get("alpha_3") or "None",
         })
     return results
 
@@ -58,7 +58,7 @@ def is_valid(result):
     return result["name"] != "Unknown"
 
 def scrubbed(value):
-    return "" if value in (None, "Unknown", "None", ["Unknown"], ["None"]) else value
+    return "" if value in (None, "Unknown", ["Unknown"]) else value
 
 def clean_data(results):
     cleaned = []
@@ -112,6 +112,7 @@ def main():
     #         return
     #     else:
     #         print(f"\nNot an available language. Try again.\n")
+    
     filename="output.csv"
     export_to_csv(clean_data(results), filename)
              

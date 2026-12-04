@@ -1,26 +1,101 @@
 name,region,languages,borders,code
-Abkhazia,Asia,"Abkhaz, Russian","GEO, RUS",
-Afghanistan,Asia,"Dari, Pashto, Turkmen","IRN, PAK, TKM, UZB, TJK, CHN",AFG
-Albania,Europe,Albanian,"MNE, GRC, MKD, UNK",ALB
+Abkhazia,Asia,"Abkhaz, Russian","Georgia, RUS",None
+Afghanistan,Asia,"Dari, Pashto, Turkmen","IRN, PAK, TKM, UZB, TJK, China",AFG
+Albania,Europe,Albanian,"MNE, Greece, MKD, UNK",ALB
 Algeria,Africa,Arabic,"TUN, LBY, NER, ESH, MRT, MLI, MAR",DZA
-American Samoa,Oceania,"English, Samoan",,ASM
-Andorra,Europe,Catalan,"FRA, ESP",AND
-Angola,Africa,Portuguese,"COG, COD, ZMB, NAM",AGO
-Anguilla,Americas,English,,AIA
-Antarctica,Antarctic,,,ATA
-Antigua and Barbuda,Americas,English,,ATG
-Argentina,Americas,"Guarani, Spanish","BOL, BRA, CHL, PRY, URY",ARG
-Armenia,Asia,Armenian,"Azerbaijan, GEO, IRN, TUR",ARM
-Aruba,Americas,"Dutch, Papiamento",,ABW
-Australia,Oceania,English,,AUS
-Austria,Europe,German,"CZE, DEU, HUN, ITA, LIE, SVK, SVN, CHE",AUT
-Azerbaijan,Asia,Azerbaijani,"Armenia, GEO, IRN, RUS, TUR",AZE
-Bahamas,Americas,English,,BHS
-Bahrain,Asia,Arabic,,BHR
+American Samoa,Oceania,"English, Samoan",None,ASM
+Andorra,Europe,Catalan,"France, ESP",AND
+Angola,Africa,Portuguese,"Congo, DRC, ZMB, NAM",AGO
+Anguilla,Americas,English,None,AIA
+Antarctica,Antarctic,,None,ATA
+Antigua and Barbuda,Americas,English,None,ATG
+Argentina,Americas,"Guarani, Spanish","Bolivia, Brazil, Chile, PRY, URY",ARG
+Armenia,Asia,Armenian,"Azerbaijan, Georgia, IRN, TUR",ARM
+Aruba,Americas,"Dutch, Papiamento",None,ABW
+Australia,Oceania,English,None,AUS
+Austria,Europe,German,"Czechia, Germany, HUN, ITA, LIE, SVK, SVN, CHE",AUT
+Azerbaijan,Asia,Azerbaijani,"Armenia, Georgia, IRN, RUS, TUR",AZE
+Bahamas,Americas,English,None,BHS
+Bahrain,Asia,Arabic,None,BHR
 Bangladesh,Asia,Bengali,"MMR, IND",BGD
-Barbados,Americas,English,,BRB
+Barbados,Americas,English,None,BRB
 Belarus,Europe,"Belarusian, Russian","LVA, LTU, POL, RUS, UKR",BLR
-Belgium,Europe,"German, French, Dutch","FRA, DEU, LUX, NLD",BEL
-Belize,Americas,"Belize Kriol, English, Spanish","GTM, MEX",BLZ
-Benin,Africa,French,"BFA, NER, NGA, TGO",BEN
-Bermuda,Americas,English,,BMU
+Belgium,Europe,"German, French, Dutch","France, Germany, LUX, NLD",BEL
+Belize,Americas,"Belize Kriol, English, Spanish","Guatemala, MEX",BLZ
+Benin,Africa,French,"Burkina Faso, NER, NGA, TGO",BEN
+Bermuda,Americas,English,None,BMU
+Bhutan,Asia,Dzongkha,"China, IND",BTN
+Bolivia,Americas,"Aymara, Guarani, Quechua, Spanish","Argentina, Brazil, Chile, PRY, PER",BOL
+Bosnia and Herzegovina,Europe,"Bosnian, Croatian, Serbian","Croatia, MNE, SRB",BIH
+Botswana,Africa,"English, Tswana","NAM, ZAF, ZMB, ZWE",BWA
+Bouvet Island,Antarctic,Norwegian,None,BVT
+Brazil,Americas,Portuguese,"Argentina, Bolivia, Colombia, French Guiana, Guyana, PRY, PER, SUR, URY, VEN",BRA
+British Indian Ocean Territory,Africa,English,None,IOT
+British Virgin Islands,Americas,English,None,VGB
+Brunei,Asia,Malay,MYS,BRN
+Bulgaria,Europe,Bulgarian,"Greece, MKD, ROU, SRB, TUR",BGR
+Burkina Faso,Africa,French,"Benin, CIV, Ghana, MLI, NER, TGO",BFA
+Burundi,Africa,"French, Rundi","DRC, RWA, TZA",BDI
+Cabo Verde,Africa,Portuguese,None,CPV
+Cambodia,Asia,Khmer,"LAO, THA, VNM",KHM
+Cameroon,Africa,"English, French","Central African Republic, Chad, Congo, Equatorial Guinea, Gabon, NGA",CMR
+Canada,Americas,"English, French",USA,CAN
+Caribbean Netherlands,Americas,"English, Dutch, Papiamento",None,BES
+Cayman Islands,Americas,English,None,CYM
+Central African Republic,Africa,"French, Sango","Cameroon, Chad, DRC, Congo, SSD, SDN",CAF
+Chad,Africa,"Arabic, French","Cameroon, Central African Republic, LBY, NER, NGA, SDN",TCD
+Chile,Americas,Spanish,"Argentina, Bolivia, PER",CHL
+China,Asia,Chinese,"Afghanistan, Bhutan, MMR, Hong Kong, IND, KAZ, NPL, PRK, KGZ, LAO, MAC, MNG, PAK, RUS, TJK, VNM",CHN
+Christmas Island,Oceania,English,None,CXR
+Cocos (Keeling) Islands,Oceania,English,None,CCK
+Colombia,Americas,Spanish,"Brazil, Ecuador, PAN, PER, VEN",COL
+Comoros,Africa,"Arabic, French, Ngazidja Comorian",None,COM
+Congo,Africa,"French, Kongo, Lingala","Angola, Cameroon, Central African Republic, DRC, Gabon",COG
+Cook Islands,Oceania,"English, Cook Islands Maori",None,COK
+Costa Rica,Americas,Spanish,"NIC, PAN",CRI
+Croatia,Europe,Croatian,"Bosnia and Herzegovina, HUN, MNE, SRB, SVN",HRV
+Cuba,Americas,Spanish,None,CUB
+Curaçao,Americas,"English, Dutch, Papiamento",None,CUW
+Cyprus,Europe,"Greek, Turkish",None,CYP
+Czechia,Europe,"Czech, Slovak","Austria, Germany, POL, SVK",CZE
+DRC,Africa,"French, Kongo, Lingala, Luba-Lulua, Swahili","Angola, Burundi, Central African Republic, Congo, RWA, SSD, TZA, UGA, ZMB",COD
+Denmark,Europe,Danish,Germany,DNK
+Djibouti,Africa,"Arabic, French","Eritrea, Ethiopia, SOM",DJI
+Dominica,Americas,English,None,DMA
+Dominican Republic,Americas,Spanish,Haiti,DOM
+Ecuador,Americas,Spanish,"Colombia, PER",ECU
+Egypt,Africa,Arabic,"ISR, LBY, PSE, SDN",EGY
+El Salvador,Americas,Spanish,"Guatemala, Honduras",SLV
+Equatorial Guinea,Africa,"French, Portuguese, Spanish","Cameroon, Gabon",GNQ
+Eritrea,Africa,"Arabic, English, Tigrinya","Djibouti, Ethiopia, SDN",ERI
+Estonia,Europe,Estonian,"LVA, RUS",EST
+Eswatini,Africa,"English, Swazi","MOZ, ZAF",SWZ
+Ethiopia,Africa,Amharic,"Djibouti, Eritrea, KEN, SOM, SSD, SDN",ETH
+Falkland Islands,Americas,English,None,FLK
+Faroe Islands,Europe,"Danish, Faroese",None,FRO
+Fiji,Oceania,"English, Fijian, Fiji Hindi",None,FJI
+Finland,Europe,"Finnish, Swedish","NOR, SWE, RUS",FIN
+France,Europe,French,"Andorra, Belgium, Germany, ITA, LUX, MCO, ESP, CHE",FRA
+French Guiana,Americas,French,"Brazil, SUR",GUF
+French Polynesia,Oceania,French,None,PYF
+French Southern and Antarctic Lands,Antarctic,French,None,ATF
+Gabon,Africa,French,"Cameroon, Congo, Equatorial Guinea",GAB
+Gambia,Africa,English,SEN,GMB
+Georgia,Asia,Georgian,"Armenia, Azerbaijan, RUS, TUR",GEO
+Germany,Europe,German,"Austria, Belgium, Czechia, Denmark, France, LUX, NLD, POL, CHE",DEU
+Ghana,Africa,English,"Burkina Faso, CIV, TGO",GHA
+Gibraltar,Europe,English,ESP,GIB
+Greece,Europe,Greek,"Albania, Bulgaria, TUR, MKD",GRC
+Greenland,Americas,Greenlandic,None,GRL
+Grenada,Americas,English,None,GRD
+Guadeloupe,Americas,French,None,GLP
+Guam,Oceania,"Chamorro, English, Spanish",None,GUM
+Guatemala,Americas,Spanish,"Belize, El Salvador, Honduras, MEX",GTM
+Guernsey,Europe,"English, French, Norman",None,GGY
+Guinea,Africa,French,"CIV, Guinea-Bissau, LBR, MLI, SEN, SLE",GIN
+Guinea-Bissau,Africa,"Portuguese, Upper Guinea Crioulo","Guinea, SEN",GNB
+Guyana,Americas,English,"Brazil, SUR, VEN",GUY
+Haiti,Americas,"French, Haitian Creole",Dominican Republic,HTI
+Heard Island and McDonald Islands,Antarctic,English,None,HMD
+Honduras,Americas,Spanish,"Guatemala, El Salvador, NIC",HND
+Hong Kong,Asia,"English, Chinese",China,HKG
